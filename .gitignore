@@ -1,0 +1,27 @@
+venv/
+venvb/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.env
+final_report.json
+# Models
+*.gguf
+*.bin
+*.safetensors
+models/
+~/.cache/huggingface/
+
+# Storage (persistent but not tracked)
+*.db
+*.sqlite
+*.sqlite3
+sessions/
+codevigil_*.json
+
+# Runtime
+__pycache__/
+*.pyc
+.env

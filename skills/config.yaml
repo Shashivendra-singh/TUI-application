@@ -1,0 +1,38 @@
+# CodeVigil Skills Configuration
+# Toggle specific disciplines for AI agents.
+
+active_skills:
+  - security-discipline
+  - coding-discipline
+  - self-verify
+  - codebase-orientation
+  - clarify-before-execute
+  - dead-code-rule
+  - debug-methodology
+  - root-cause-first
+
+# You can add more from the skills/ folder:
+# - abstraction-discipline
+# - async-discipline
+# - boredom-detection
+# - cognitive-load
+# - comment-discipline
+# - consistency-enforcer
+# - context-decay
+# - debt-register
+# - decompose-first
+# - diff-discipline
+# - env-config-discipline
+# - epistemic-calibration
+# - failure-taxonomy
+# - git-discipline
+# - implementation-plan
+# - layering-discipline
+# - minimal-footprint
+# - performance-awareness
+# - progressive-output
+# - question-discipline
+# - read-before-change
+# - response-discipline
+# - test-quality
+# - user-model-tracker

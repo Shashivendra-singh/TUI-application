@@ -1,0 +1,425 @@
+[
+  {
+    "timestamp": "2026-03-13T22:24:34.952743Z",
+    "agent": "a",
+    "file_path": "bad.py",
+    "line_start": 1,
+    "line_end": 1,
+    "reason": "file_not_found",
+    "original_description": "desc"
+  },
+  {
+    "timestamp": "2026-03-13T22:24:34.952908Z",
+    "agent": "a",
+    "file_path": "test.py",
+    "line_start": 10,
+    "line_end": 11,
+    "reason": "invalid_line_range",
+    "original_description": "desc"
+  },
+  {
+    "timestamp": "2026-03-13T22:24:34.952935Z",
+    "agent": "a",
+    "file_path": "test.py",
+    "line_start": 3,
+    "line_end": 3,
+    "reason": "empty_line_reference",
+    "original_description": "desc"
+  },
+  {
+    "timestamp": "2026-03-14T00:24:46.940820Z",
+    "agent": "developer",
+    "file_path": "src/auth/login.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "empty_line_reference",
+    "original_description": "Real finding"
+  },
+  {
+    "timestamp": "2026-03-14T00:24:46.940994Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:25:54.051682Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:26:59.669310Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:27:46.004854Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:28:14.248737Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:28:43.870200Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:29:37.178385Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:31:56.210583Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:32:17.063249Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:33:36.646380Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:34:31.906688Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:35:13.842744Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:36:13.093791Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:36:44.480816Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:37:11.780203Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:37:57.867836Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:38:26.638720Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:39:27.507834Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:40:27.659999Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:43:27.606249Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:45:13.195805Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:46:35.038287Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:47:48.399376Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:48:20.376415Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:51:41.049902Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:52:43.104784Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:53:15.051544Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:53:54.323338Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:54:41.533231Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:56:25.292756+00:00Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T00:56:52.398682+00:00Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T08:59:53.962796+00:00Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T10:01:23.535184+00:00Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T10:02:48.280692+00:00Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T10:03:32.338056+00:00Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T10:03:53.090054+00:00Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T10:04:35.385883+00:00Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T10:05:31.138336+00:00Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T10:06:10.392451+00:00Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T10:30:33.924399+00:00Z",
+    "agent": "developer",
+    "file_path": "nonexistent/ghost.py",
+    "line_start": 1,
+    "line_end": 5,
+    "reason": "file_not_found",
+    "original_description": "File does not exist"
+  },
+  {
+    "timestamp": "2026-03-14T11:04:00.950477+00:00Z",
+    "agent": "Developer",
+    "file_path": "/private/var/folders/nf/c7njmrzd179gpr345kc1bbhh0000gn/T/codevigil-aff3f858-0088-40c7-942e-fff8f2da96bc/repo/libro_api/main.py",
+    "line_start": 169,
+    "line_end": 182,
+    "reason": "invalid_line_range",
+    "original_description": "The 'get_audit_logs' function contains complex query building logic that belongs in the 'crud' layer."
+  },
+  {
+    "timestamp": "2026-03-14T11:04:00.951119+00:00Z",
+    "agent": "Developer",
+    "file_path": "/private/var/folders/nf/c7njmrzd179gpr345kc1bbhh0000gn/T/codevigil-aff3f858-0088-40c7-942e-fff8f2da96bc/repo/libro_api/crud.py",
+    "line_start": 1,
+    "line_end": 350,
+    "reason": "invalid_line_range",
+    "original_description": "Several functions like 'get_books', 'get_users', and 'get_loans' are missing comprehensive return type annotations."
+  },
+  {
+    "timestamp": "2026-03-14T11:04:00.952045+00:00Z",
+    "agent": "Developer",
+    "file_path": "/private/var/folders/nf/c7njmrzd179gpr345kc1bbhh0000gn/T/codevigil-aff3f858-0088-40c7-942e-fff8f2da96bc/repo/libro_api/crud.py",
+    "line_start": 346,
+    "line_end": 348,
+    "reason": "invalid_line_range",
+    "original_description": "The 'two weeks' duration is a magic number hardcoded as a literal expression."
+  }
+]

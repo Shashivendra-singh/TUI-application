@@ -1,0 +1,335 @@
+/* CodeVigil TUI Stylesheet */
+
+Screen {
+    background: #0d1117;
+    color: #e6edf3;
+    layers: base overlay;
+}
+
+/* ── Header / Footer ────────────────────────────────────────────────────── */
+
+Header {
+    dock: top;
+    height: 3;
+    background: #161b22;
+    color: #58a6ff;
+    text-style: bold;
+    border-bottom: solid #30363d;
+}
+
+Footer {
+    background: #161b22;
+    color: #8b949e;
+    border-top: solid #30363d;
+}
+
+/* ── Home Screen ─────────────────────────────────────────────────────────── */
+
+#home-container {
+    layout: vertical;
+    align: center middle;
+    width: 100%;
+    height: 100%;
+    padding: 1 4;
+}
+
+#logo {
+    content-align: center middle;
+    color: #58a6ff;
+    text-style: bold;
+    height: 5;
+    margin-bottom: 1;
+}
+
+#tagline {
+    content-align: center middle;
+    color: #8b949e;
+    height: 1;
+    margin-bottom: 2;
+}
+
+#action-grid {
+    layout: grid;
+    grid-size: 2;
+    grid-gutter: 1 2;
+    width: 80;
+    height: 12;
+    margin-bottom: 2;
+}
+
+.action-card {
+    background: #161b22;
+    border: solid #30363d;
+    border-radius: 1;
+    padding: 1 2;
+    content-align: center middle;
+    text-style: bold;
+}
+
+.action-card:hover {
+    border: solid #58a6ff;
+    background: #1c2128;
+}
+
+.action-card.-primary {
+    border: solid #238636;
+    color: #3fb950;
+}
+
+.action-card.-primary:hover {
+    background: #1a2e1a;
+}
+
+#scan-form {
+    width: 80;
+    background: #161b22;
+    border: solid #30363d;
+    padding: 1 2;
+    margin-bottom: 1;
+}
+
+#scan-form Label {
+    color: #8b949e;
+    margin-bottom: 0;
+}
+
+#scan-path-input {
+    width: 100%;
+    background: #0d1117;
+    border: solid #30363d;
+    color: #e6edf3;
+}
+
+#scan-path-input:focus {
+    border: solid #58a6ff;
+}
+
+#provider-label {
+    color: #8b949e;
+    margin-top: 1;
+}
+
+#provider-select {
+    width: 100%;
+    background: #0d1117;
+    border: solid #30363d;
+}
+
+#button-row {
+    layout: horizontal;
+    height: 3;
+    width: 80;
+    align: right middle;
+}
+
+#btn-scan {
+    background: #238636;
+    color: white;
+    border: none;
+    min-width: 16;
+    margin-right: 1;
+}
+
+#btn-scan:hover {
+    background: #2ea043;
+}
+
+#btn-setup {
+    background: #21262d;
+    color: #e6edf3;
+    border: solid #30363d;
+    min-width: 16;
+}
+
+#btn-setup:hover {
+    background: #30363d;
+}
+
+/* ── Provider Setup Screen ───────────────────────────────────────────────── */
+
+#setup-container {
+    layout: vertical;
+    align: center middle;
+    padding: 2 4;
+}
+
+#setup-title {
+    content-align: center middle;
+    color: #58a6ff;
+    text-style: bold;
+    height: 2;
+    margin-bottom: 1;
+}
+
+#provider-grid {
+    layout: grid;
+    grid-size: 2;
+    grid-gutter: 1;
+    width: 80;
+    margin-bottom: 1;
+}
+
+.provider-btn {
+    background: #161b22;
+    border: solid #30363d;
+    color: #e6edf3;
+    height: 3;
+}
+
+.provider-btn:hover {
+    border: solid #58a6ff;
+}
+
+.provider-btn.-selected {
+    border: solid #3fb950;
+    background: #1a2e1a;
+    color: #3fb950;
+}
+
+#api-key-container {
+    width: 80;
+    background: #161b22;
+    border: solid #30363d;
+    padding: 1 2;
+    margin-bottom: 1;
+}
+
+#api-key-label {
+    color: #8b949e;
+}
+
+#api-key-input {
+    width: 100%;
+    background: #0d1117;
+    border: solid #30363d;
+    color: #e6edf3;
+    password: true;
+}
+
+#api-key-input:focus {
+    border: solid #58a6ff;
+}
+
+#key-status {
+    color: #3fb950;
+    height: 1;
+    margin-top: 1;
+}
+
+#btn-save-key {
+    background: #238636;
+    color: white;
+    border: none;
+    margin-top: 1;
+    min-width: 20;
+}
+
+#btn-back {
+    background: #21262d;
+    color: #e6edf3;
+    border: solid #30363d;
+    margin-top: 1;
+    min-width: 14;
+}
+
+/* ── Scan / Results Screen ───────────────────────────────────────────────── */
+
+#scan-container {
+    layout: vertical;
+    padding: 1 2;
+}
+
+#scan-header {
+    layout: horizontal;
+    height: 3;
+    align: left middle;
+    margin-bottom: 1;
+}
+
+#scan-title {
+    color: #58a6ff;
+    text-style: bold;
+    width: 1fr;
+}
+
+#scan-status {
+    color: #8b949e;
+    content-align: right middle;
+}
+
+#log-panel {
+    height: 1fr;
+    background: #0d1117;
+    border: solid #30363d;
+    overflow-y: auto;
+    padding: 0 1;
+}
+
+RichLog {
+    background: #0d1117;
+    color: #e6edf3;
+    scrollbar-color: #30363d #0d1117;
+}
+
+#findings-panel {
+    height: 12;
+    background: #161b22;
+    border: solid #30363d;
+    overflow-y: auto;
+    margin-top: 1;
+}
+
+DataTable {
+    background: #161b22;
+    color: #e6edf3;
+}
+
+DataTable > .datatable--header {
+    background: #21262d;
+    color: #8b949e;
+    text-style: bold;
+}
+
+DataTable > .datatable--cursor {
+    background: #1c2128;
+}
+
+#result-footer {
+    layout: horizontal;
+    height: 3;
+    align: right middle;
+    margin-top: 1;
+}
+
+#btn-export {
+    background: #21262d;
+    color: #e6edf3;
+    border: solid #30363d;
+    margin-right: 1;
+    min-width: 16;
+}
+
+#btn-new-scan {
+    background: #238636;
+    color: white;
+    border: none;
+    min-width: 16;
+}
+
+/* ── Progress Bar ───────────────────────────────────────────────────────── */
+
+ProgressBar {
+    color: #58a6ff;
+}
+
+ProgressBar Bar {
+    color: #3fb950;
+    background: #21262d;
+}
+
+/* ── Misc ────────────────────────────────────────────────────────────────── */
+
+.severity-critical { color: #f85149; text-style: bold; }
+.severity-high     { color: #e3b341; }
+.severity-medium   { color: #d29922; }
+.severity-low      { color: #3fb950; }

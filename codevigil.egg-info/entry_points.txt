@@ -1,0 +1,2 @@
+[console_scripts]
+codevigil = codevigil.cli:app
